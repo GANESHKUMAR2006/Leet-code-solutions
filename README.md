@@ -196,6 +196,7 @@ All solutions in this repository are publicly available for learning and referen
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/GANESHKUMAR2006/Leet-code-solutions/tree/main/3720-lexicographically-smallest-permutation-greater-than-target/) | Medium |
 | [3734-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/GANESHKUMAR2006/Leet-code-solutions/tree/main/3734-lexicographically-smallest-palindromic-permutation-greater-than-target/) | Hard |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/GANESHKUMAR2006/Leet-code-solutions/tree/main/3863-minimum-operations-to-sort-a-string/) | Medium |
+| [3884-first-matching-character-from-both-ends](https://github.com/GANESHKUMAR2006/Leet-code-solutions/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -234,6 +235,7 @@ All solutions in this repository are publicly available for learning and referen
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/GANESHKUMAR2006/Leet-code-solutions/tree/main/2472-maximum-number-of-non-overlapping-palindrome-substrings/) | Hard |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/GANESHKUMAR2006/Leet-code-solutions/tree/main/2911-minimum-changes-to-make-k-semi-palindromes/) | Hard |
 | [3734-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/GANESHKUMAR2006/Leet-code-solutions/tree/main/3734-lexicographically-smallest-palindromic-permutation-greater-than-target/) | Hard |
+| [3884-first-matching-character-from-both-ends](https://github.com/GANESHKUMAR2006/Leet-code-solutions/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
