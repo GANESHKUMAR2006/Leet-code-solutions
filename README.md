@@ -24,6 +24,7 @@ All solutions in this repository are publicly available for learning and referen
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0300-longest-increasing-subsequence](https://github.com/GANESHKUMAR2006/Leet-code-solutions/tree/main/0300-longest-increasing-subsequence/) | Medium |
 | [0322-coin-change](https://github.com/GANESHKUMAR2006/Leet-code-solutions/tree/main/0322-coin-change/) | Medium |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/GANESHKUMAR2006/Leet-code-solutions/tree/main/0453-minimum-moves-to-equal-array-elements/) | Medium |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/GANESHKUMAR2006/Leet-code-solutions/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
@@ -108,6 +109,7 @@ All solutions in this repository are publicly available for learning and referen
 | [0022-generate-parentheses](https://github.com/GANESHKUMAR2006/Leet-code-solutions/tree/main/0022-generate-parentheses/) | Medium |
 | [0032-longest-valid-parentheses](https://github.com/GANESHKUMAR2006/Leet-code-solutions/tree/main/0032-longest-valid-parentheses/) | Hard |
 | [0115-distinct-subsequences](https://github.com/GANESHKUMAR2006/Leet-code-solutions/tree/main/0115-distinct-subsequences/) | Hard |
+| [0300-longest-increasing-subsequence](https://github.com/GANESHKUMAR2006/Leet-code-solutions/tree/main/0300-longest-increasing-subsequence/) | Medium |
 | [0322-coin-change](https://github.com/GANESHKUMAR2006/Leet-code-solutions/tree/main/0322-coin-change/) | Medium |
 | [0678-valid-parenthesis-string](https://github.com/GANESHKUMAR2006/Leet-code-solutions/tree/main/0678-valid-parenthesis-string/) | Medium |
 | [0940-distinct-subsequences-ii](https://github.com/GANESHKUMAR2006/Leet-code-solutions/tree/main/0940-distinct-subsequences-ii/) | Hard |
@@ -300,6 +302,7 @@ All solutions in this repository are publicly available for learning and referen
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0300-longest-increasing-subsequence](https://github.com/GANESHKUMAR2006/Leet-code-solutions/tree/main/0300-longest-increasing-subsequence/) | Medium |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/GANESHKUMAR2006/Leet-code-solutions/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/GANESHKUMAR2006/Leet-code-solutions/tree/main/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum/) | Medium |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/GANESHKUMAR2006/Leet-code-solutions/tree/main/1658-minimum-operations-to-reduce-x-to-zero/) | Medium |
@@ -502,4 +505,8 @@ All solutions in this repository are publicly available for learning and referen
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/GANESHKUMAR2006/Leet-code-solutions/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
+## Longest Increasing Subsequence
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0300-longest-increasing-subsequence](https://github.com/GANESHKUMAR2006/Leet-code-solutions/tree/main/0300-longest-increasing-subsequence/) | Medium |
 <!---LeetCode Topics End-->
