@@ -1,10 +1,11 @@
 class Solution:
     def lengthOfLIS(self, nums: List[int]) -> int:
-        Arr=[]
-        for num in nums:
-            idx=bisect_left(Arr,num)
-            if idx==len(Arr):
-                Arr.append(num)
-            else:
-                Arr[idx]=num
-        return len(Arr)
+        lis = [1]*(len(nums))
+        ans = 1
+        for i in range(len(nums)):
+            for left in range(i):
+                if nums[left]<nums[i]:
+                    if lis[left]+1>lis[i]:
+                        lis[i]=lis[left]+1
+            ans = max(ans,lis[i])
+        return ans
