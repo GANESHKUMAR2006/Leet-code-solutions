@@ -43,6 +43,7 @@ All solutions in this repository are publicly available for learning and referen
 | [1882-process-tasks-using-servers](https://github.com/GANESHKUMAR2006/Leet-code-solutions/tree/main/1882-process-tasks-using-servers/) | Medium |
 | [2089-find-target-indices-after-sorting-array](https://github.com/GANESHKUMAR2006/Leet-code-solutions/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/GANESHKUMAR2006/Leet-code-solutions/tree/main/2091-removing-minimum-and-maximum-from-array/) | Medium |
+| [2097-valid-arrangement-of-pairs](https://github.com/GANESHKUMAR2006/Leet-code-solutions/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/GANESHKUMAR2006/Leet-code-solutions/tree/main/2267-check-if-there-is-a-valid-parentheses-string-path/) | Hard |
 | [2333-minimum-sum-of-squared-difference](https://github.com/GANESHKUMAR2006/Leet-code-solutions/tree/main/2333-minimum-sum-of-squared-difference/) | Medium |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/GANESHKUMAR2006/Leet-code-solutions/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
@@ -283,6 +284,7 @@ All solutions in this repository are publicly available for learning and referen
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/GANESHKUMAR2006/Leet-code-solutions/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [1254-number-of-closed-islands](https://github.com/GANESHKUMAR2006/Leet-code-solutions/tree/main/1254-number-of-closed-islands/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/GANESHKUMAR2006/Leet-code-solutions/tree/main/1267-count-servers-that-communicate/) | Medium |
+| [2097-valid-arrangement-of-pairs](https://github.com/GANESHKUMAR2006/Leet-code-solutions/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/GANESHKUMAR2006/Leet-code-solutions/tree/main/2265-count-nodes-equal-to-average-of-subtree/) | Medium |
 | [3331-find-subtree-sizes-after-changes](https://github.com/GANESHKUMAR2006/Leet-code-solutions/tree/main/3331-find-subtree-sizes-after-changes/) | Medium |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/GANESHKUMAR2006/Leet-code-solutions/tree/main/3619-count-islands-with-total-value-divisible-by-k/) | Medium |
@@ -479,6 +481,7 @@ All solutions in this repository are publicly available for learning and referen
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/GANESHKUMAR2006/Leet-code-solutions/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
+| [2097-valid-arrangement-of-pairs](https://github.com/GANESHKUMAR2006/Leet-code-solutions/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 ## Topological Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -487,4 +490,16 @@ All solutions in this repository are publicly available for learning and referen
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/GANESHKUMAR2006/Leet-code-solutions/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
+## Eulerian Circuit
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/GANESHKUMAR2006/Leet-code-solutions/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
+## Eulerian Path
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/GANESHKUMAR2006/Leet-code-solutions/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
+## Semi-Eulerian Graph
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2097-valid-arrangement-of-pairs](https://github.com/GANESHKUMAR2006/Leet-code-solutions/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 <!---LeetCode Topics End-->
