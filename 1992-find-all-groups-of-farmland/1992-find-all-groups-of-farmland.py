@@ -7,9 +7,8 @@ class Solution:
         visit = [[False]*(m) for _ in range(n)]
 
         def dfs(i,j):
-            nonlocal s1,s2
-            s1 = max(i,s1)
-            s2 = max(j,s2)
+            self.s1 = max(i,self.s1)
+            self.s2 = max(j,self.s2)
             if i<0 or i>=n or j<0 or j>=m:
                 return 
             for nr,nc in direction:
@@ -25,11 +24,11 @@ class Solution:
                 if land[i][j]==1 and not visit[i][j]:
                     left = i 
                     right = j 
-                    s1 = i 
-                    s2 = j
+                    self.s1 = i 
+                    self.s2 = j
                     visit[i][j] = True 
                     dfs(i,j)
-                    ans.append([left,right,s1,s2])
+                    ans.append([left,right,self.s1,self.s2])
                     
                     
         return ans
