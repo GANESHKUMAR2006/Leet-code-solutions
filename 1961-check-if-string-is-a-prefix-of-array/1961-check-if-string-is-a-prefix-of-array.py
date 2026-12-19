@@ -5,4 +5,6 @@ class Solution:
             new+=i
             if new==s:
                 return True
+            if len(new)>len(s):
+                return False
         return False
