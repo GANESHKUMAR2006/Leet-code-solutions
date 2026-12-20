@@ -48,6 +48,7 @@ All solutions in this repository are publicly available for learning and referen
 | [2089-find-target-indices-after-sorting-array](https://github.com/GANESHKUMAR2006/Leet-code-solutions/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/GANESHKUMAR2006/Leet-code-solutions/tree/main/2091-removing-minimum-and-maximum-from-array/) | Medium |
 | [2097-valid-arrangement-of-pairs](https://github.com/GANESHKUMAR2006/Leet-code-solutions/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
+| [2104-sum-of-subarray-ranges](https://github.com/GANESHKUMAR2006/Leet-code-solutions/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [2256-minimum-average-difference](https://github.com/GANESHKUMAR2006/Leet-code-solutions/tree/main/2256-minimum-average-difference/) | Medium |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/GANESHKUMAR2006/Leet-code-solutions/tree/main/2267-check-if-there-is-a-valid-parentheses-string-path/) | Hard |
 | [2295-replace-elements-in-an-array](https://github.com/GANESHKUMAR2006/Leet-code-solutions/tree/main/2295-replace-elements-in-an-array/) | Medium |
@@ -415,6 +416,7 @@ All solutions in this repository are publicly available for learning and referen
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/GANESHKUMAR2006/Leet-code-solutions/tree/main/1190-reverse-substrings-between-each-pair-of-parentheses/) | Medium |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/GANESHKUMAR2006/Leet-code-solutions/tree/main/1541-minimum-insertions-to-balance-a-parentheses-string/) | Medium |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/GANESHKUMAR2006/Leet-code-solutions/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
+| [2104-sum-of-subarray-ranges](https://github.com/GANESHKUMAR2006/Leet-code-solutions/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/GANESHKUMAR2006/Leet-code-solutions/tree/main/3420-count-non-decreasing-subarrays-after-k-operations/) | Hard |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/GANESHKUMAR2006/Leet-code-solutions/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Bracket Sequences
@@ -477,6 +479,7 @@ All solutions in this repository are publicly available for learning and referen
 ## Monotonic Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/GANESHKUMAR2006/Leet-code-solutions/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/GANESHKUMAR2006/Leet-code-solutions/tree/main/3420-count-non-decreasing-subarrays-after-k-operations/) | Hard |
 ## Monotonic Queue
 | Problem Name | Difficulty |
