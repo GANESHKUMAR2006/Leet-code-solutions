@@ -96,6 +96,7 @@ All solutions in this repository are publicly available for learning and referen
 | [0319-bulb-switcher](https://github.com/GANESHKUMAR2006/Leet-code-solutions/tree/main/0319-bulb-switcher/) | Medium |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/GANESHKUMAR2006/Leet-code-solutions/tree/main/0453-minimum-moves-to-equal-array-elements/) | Medium |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/GANESHKUMAR2006/Leet-code-solutions/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
+| [0672-bulb-switcher-ii](https://github.com/GANESHKUMAR2006/Leet-code-solutions/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [0836-rectangle-overlap](https://github.com/GANESHKUMAR2006/Leet-code-solutions/tree/main/0836-rectangle-overlap/) | Easy |
 | [1352-product-of-the-last-k-numbers](https://github.com/GANESHKUMAR2006/Leet-code-solutions/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
 | [1401-circle-and-rectangle-overlapping](https://github.com/GANESHKUMAR2006/Leet-code-solutions/tree/main/1401-circle-and-rectangle-overlapping/) | Medium |
@@ -284,6 +285,7 @@ All solutions in this repository are publicly available for learning and referen
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0672-bulb-switcher-ii](https://github.com/GANESHKUMAR2006/Leet-code-solutions/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/GANESHKUMAR2006/Leet-code-solutions/tree/main/2897-apply-operations-on-array-to-maximize-sum-of-squares/) | Hard |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/GANESHKUMAR2006/Leet-code-solutions/tree/main/3568-minimum-moves-to-clean-the-classroom/) | Medium |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/GANESHKUMAR2006/Leet-code-solutions/tree/main/3644-maximum-k-to-sort-a-permutation/) | Medium |
@@ -293,6 +295,7 @@ All solutions in this repository are publicly available for learning and referen
 | ------- | ------- |
 | [0301-remove-invalid-parentheses](https://github.com/GANESHKUMAR2006/Leet-code-solutions/tree/main/0301-remove-invalid-parentheses/) | Hard |
 | [0322-coin-change](https://github.com/GANESHKUMAR2006/Leet-code-solutions/tree/main/0322-coin-change/) | Medium |
+| [0672-bulb-switcher-ii](https://github.com/GANESHKUMAR2006/Leet-code-solutions/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [1096-brace-expansion-ii](https://github.com/GANESHKUMAR2006/Leet-code-solutions/tree/main/1096-brace-expansion-ii/) | Hard |
 | [1202-smallest-string-with-swaps](https://github.com/GANESHKUMAR2006/Leet-code-solutions/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/GANESHKUMAR2006/Leet-code-solutions/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
@@ -322,6 +325,7 @@ All solutions in this repository are publicly available for learning and referen
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0672-bulb-switcher-ii](https://github.com/GANESHKUMAR2006/Leet-code-solutions/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/GANESHKUMAR2006/Leet-code-solutions/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/GANESHKUMAR2006/Leet-code-solutions/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [1254-number-of-closed-islands](https://github.com/GANESHKUMAR2006/Leet-code-solutions/tree/main/1254-number-of-closed-islands/) | Medium |
