@@ -6,7 +6,7 @@ class Solution:
         for i in range(n):
             mp[bulbs[i]]+=1
         ans=[]
-        for val in set(bulbs):
+        for val in mp:
             if mp[val]%2==1:
                 ans.append(val)
         return sorted(ans)
