@@ -91,6 +91,7 @@ All solutions in this repository are publicly available for learning and referen
 | [3934-smallest-unique-subarray](https://github.com/GANESHKUMAR2006/Leet-code-solutions/tree/main/3934-smallest-unique-subarray/) | Hard |
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/GANESHKUMAR2006/Leet-code-solutions/tree/main/3942-minimum-operations-to-sort-a-permutation/) | Medium |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/GANESHKUMAR2006/Leet-code-solutions/tree/main/3946-maximum-number-of-items-from-sale-i/) | Medium |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/GANESHKUMAR2006/Leet-code-solutions/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -162,6 +163,7 @@ All solutions in this repository are publicly available for learning and referen
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/GANESHKUMAR2006/Leet-code-solutions/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
 | [3903-smallest-stable-index-i](https://github.com/GANESHKUMAR2006/Leet-code-solutions/tree/main/3903-smallest-stable-index-i/) | Easy |
 | [3904-smallest-stable-index-ii](https://github.com/GANESHKUMAR2006/Leet-code-solutions/tree/main/3904-smallest-stable-index-ii/) | Medium |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/GANESHKUMAR2006/Leet-code-solutions/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Game Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
