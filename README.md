@@ -357,6 +357,7 @@ All solutions in this repository are publicly available for learning and referen
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0278-first-bad-version](https://github.com/GANESHKUMAR2006/Leet-code-solutions/tree/main/0278-first-bad-version/) | Easy |
 | [0300-longest-increasing-subsequence](https://github.com/GANESHKUMAR2006/Leet-code-solutions/tree/main/0300-longest-increasing-subsequence/) | Medium |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/GANESHKUMAR2006/Leet-code-solutions/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/GANESHKUMAR2006/Leet-code-solutions/tree/main/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum/) | Medium |
@@ -585,4 +586,8 @@ All solutions in this repository are publicly available for learning and referen
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0319-bulb-switcher](https://github.com/GANESHKUMAR2006/Leet-code-solutions/tree/main/0319-bulb-switcher/) | Medium |
+## Interactive
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0278-first-bad-version](https://github.com/GANESHKUMAR2006/Leet-code-solutions/tree/main/0278-first-bad-version/) | Easy |
 <!---LeetCode Topics End-->
